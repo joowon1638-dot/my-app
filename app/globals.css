@@ -163,6 +163,16 @@ a {
   background: var(--color-primary);
 }
 
+/* GEO 소개 문단 - 검색·AI용 부가 설명이라 버튼보다 작게, 눈에 덜 띄게 배치 */
+.home-geo-intro {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+  opacity: 0.75;
+  max-width: 480px;
+  margin-top: 40px;
+}
+
 .category-icon {
   font-size: 40px;
   line-height: 1;

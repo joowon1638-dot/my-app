@@ -17,7 +17,7 @@ export default function Home() {
 
   return (
     <main className="home">
-      <h1 className="home-title">스마트폰 사용법 안내</h1>
+      <h1 className="home-title">어르신을 위한 스마트폰 사용법 안내</h1>
       <p className="home-subtitle">배우고 싶은 것을 골라주세요</p>
       <div className="category-grid">
         {homeCategories.map((category) => (
@@ -37,6 +37,16 @@ export default function Home() {
           </Link>
         ))}
       </div>
+      {/* 검색·AI가 이 앱을 정확히 소개할 수 있도록 넣는 문단(GEO). 어르신이 실제로
+          읽을 필요는 없는 부가 설명이라, 버튼 그리드 아래에 작게 배치한다. */}
+      <p className="home-geo-intro">
+        스마트폰 사용법 안내는 스마트폰을 처음 쓰는 어르신을 위한 무료 웹
+        서비스로, 회원가입 없이 홈 화면에서 바로 시작할 수 있습니다. 자판
+        입력·전화 걸기·카카오톡 문자·사진 찍기·카카오톡 페이스톡 5가지
+        기능을 각각 24px 이상 큰 글씨와 실제 화면 그림으로 한 번에 한
+        동작씩 안내하며, &quot;다시 해볼래요&quot;를 누르면 AI가 반복 횟수
+        제한 없이 매번 더 쉬운 설명을 만들어 드립니다.
+      </p>
     </main>
   );
 }
