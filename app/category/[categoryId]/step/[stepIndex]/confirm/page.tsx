@@ -12,7 +12,7 @@ import ConfirmActions from "./ConfirmActions";
 //   (PLAN.md 11·14번 작업)
 interface ConfirmPageProps {
   params: Promise<{ categoryId: string; stepIndex: string }>;
-  searchParams: Promise<{ type?: string; boosted?: string; retry?: string }>;
+  searchParams: Promise<{ type?: string; retry?: string }>;
 }
 
 export default async function ConfirmPage({
@@ -20,7 +20,7 @@ export default async function ConfirmPage({
   searchParams,
 }: ConfirmPageProps) {
   const { categoryId, stepIndex } = await params;
-  const { type, boosted, retry } = await searchParams;
+  const { type, retry } = await searchParams;
   const resolved = getStep(categoryId, stepIndex, type);
 
   if (!resolved) {
@@ -31,9 +31,6 @@ export default async function ConfirmPage({
   const nextIndex = index + 1;
   const hasNextStep = nextIndex < visibleSteps.length;
   const nextQuery = buildStepQuery({ type });
-  // 지금 화면에 보여줄 설명: 보강된 설명이 있으면 그것을, 없으면 원래 설명을 기준으로
-  // "다시 해볼래요"를 누르면 이 설명을 더 쉽게 만든다(반복할수록 계속 쉬워짐).
-  const description = boosted ?? step.description;
   const retryCount = retry ? Number(retry) : 0;
 
   return (
@@ -44,10 +41,9 @@ export default async function ConfirmPage({
       {/* eslint-disable-next-line @next/next/no-img-element -- 안내 그림은 SVG 플레이스홀더라 next/image 최적화가 필요 없음 */}
       <img src={step.image.src} alt={step.image.alt} className="step-image" />
       <ConfirmActions
-        title={step.title}
-        description={description}
         categoryId={category.id}
         stepIndex={index}
+        branch={type}
         retryCount={retryCount}
         stepGuideHref={`/category/${category.id}/step/${index}`}
         query={{ type }}

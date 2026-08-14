@@ -11,12 +11,13 @@ import { logEvent } from "@/lib/log-event";
 // 성공하면 안내 화면(단계별 안내)으로 돌아가 보강된 설명을 보여주고, 사용자는
 // 다시 실습→확인 순서를 거칩니다. 반복 횟수 제한은 없습니다. (PLAN.md 11번 작업)
 // 두 버튼 모두 학습 통계 로그(step_understood / step_retry)를 함께 보냅니다. (PLAN.md 14번 작업)
+// /api/simplify에는 원래 설명 텍스트를 직접 보내지 않고 categoryId/stepIndex/branch만
+// 보낸다. 원문은 서버가 content/categories에서 직접 조회한다(보안 검토 H1/H2 조치).
 interface ConfirmActionsProps {
-  title: string;
-  /** 지금 화면에 보이는 설명(보강된 설명이 있으면 그것). "다시 해볼래요"는 이걸 기준으로 더 쉽게 만든다 */
-  description: string;
   categoryId: string;
   stepIndex: number;
+  /** 자판 카테고리처럼 선택에 따라 스텝이 갈리는 경우의 선택 값(예: "cheonjiin") */
+  branch: string | undefined;
   /** 지금까지 이 스텝에서 "다시 해볼래요"를 몇 번 눌렀는지 */
   retryCount: number;
   /** 보강된 설명과 함께 돌아갈 단계별 안내 화면 경로 (쿼리 문자열 제외) */
@@ -30,10 +31,9 @@ interface ConfirmActionsProps {
 type RetryStatus = "idle" | "loading" | "error";
 
 export default function ConfirmActions({
-  title,
-  description,
   categoryId,
   stepIndex,
+  branch,
   retryCount,
   stepGuideHref,
   query,
@@ -55,7 +55,12 @@ export default function ConfirmActions({
       const response = await fetch("/api/simplify", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ title, description }),
+        body: JSON.stringify({
+          categoryId,
+          stepIndex,
+          branch,
+          retryCount: nextRetryCount,
+        }),
       });
 
       if (!response.ok) {

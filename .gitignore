@@ -28,6 +28,8 @@ next-env.d.ts
 
 .vercel
 .env*
+# 실제 값이 없는 환경변수 이름 목록(템플릿)은 저장소에 포함시킨다
+!.env.example
 
 # supabase
 supabase/.temp
@@ -37,3 +39,6 @@ trash-can/
 
 # bkit 플러그인 내부 실행 상태(세션 기록·토큰 사용량 등) — 앱 코드가 아니라 안 올림
 .bkit/
+
+# Claude Code 서브에이전트 메모리(세션 간 학습 메모) — 앱 코드가 아니라 안 올림
+.claude/agent-memory/
