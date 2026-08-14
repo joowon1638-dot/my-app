@@ -19,12 +19,13 @@ Vercel에 배포**한다.
 - [x] 학습 진행 상황은 저장되지 않고 재방문/중단 후 복귀 시 항상 홈 화면부터 시작함
 - [x] 카테고리 진입/스텝별 이해했어요/다시 해볼래요/카테고리 완료 4종 이벤트가 1회성 세션ID와 함께 Supabase에 익명 로그로 수집되어, PRD 3절의 완료율·소요시간을 계산할 수 있음
 - [x] 인터넷 연결이 끊기면 큰 글씨 안내 화면이 표시됨
-- [ ] Vercel에 배포되어 모바일 브라우저(Android/iOS)에서 정상 동작함
-      — ⚠️ 2번 작업 때 배포한 뒤로 재배포하지 않아, 지금 배포본은 초기 빈 화면 상태다.
-      Vercel 환경 변수(SUPABASE_URL/SUPABASE_SERVICE_ROLE_KEY 등)도 아직 등록 안 됨.
-      재배포는 별도 확인 후 진행할 것 (아래 "남은 일" 참고)
+- [x] Vercel에 배포되어 모바일 브라우저(Android/iOS)에서 정상 동작함
+      — https://my-app-wheat-nine-27.vercel.app 로 재배포 완료. 런타임 전용 환경 변수
+      (OPENAI_API_KEY/SUPABASE_URL/SUPABASE_SERVICE_ROLE_KEY)만 Vercel Production에
+      등록했고, 홈 화면 진입 → 카테고리 진입 → Supabase `learning_events`에 이벤트
+      저장까지 실제 배포본에서 확인함.
 
-> 위 8개 중 7개는 로컬(`npm run dev`)에서 직접 확인 완료. 마지막 배포 항목만 남았다.
+> 8개 성공 기준 모두 확인 완료(로컬 7개 + 배포본 1개).
 
 ---
 
@@ -59,8 +60,6 @@ Vercel에 배포**한다.
 
 ## 남은 일
 
-작업 순서 1~17번은 모두 끝났지만, **배포본(Vercel)에는 아직 반영되지 않았습니다.**
-- 2번 작업 때 만든 배포는 그 시점의 빈 화면 그대로다.
-- Vercel에 `SUPABASE_URL`/`SUPABASE_SERVICE_ROLE_KEY` 등 환경 변수가 아직 없어서,
-  지금 재배포해도 학습 통계 로그는 저장되지 않는다.
-- 재배포 + 환경 변수 등록은 실제 서비스로 내보내는 행동이라, 사용자 확인 후 진행한다.
+작업 순서 1~17번과 배포까지 모두 끝났습니다. 남은 항목은 없습니다.
+- 저장소: https://github.com/joowon1638-dot/my-app (public)
+- 배포: https://my-app-wheat-nine-27.vercel.app
