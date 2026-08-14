@@ -1,0 +1,291 @@
+/* ==========================================================================
+   공통 디자인 토큰 (PLAN.md 3번 작업)
+   전 화면이 이 값을 공유합니다. CLAUDE.md 규칙을 그대로 반영합니다.
+   - 노랑-연두 계열의 밝고 부드러운 색상
+   - 본문 글자 24px 이상
+   - 버튼 터치 영역 48x48px 이상
+   - 둥근 모서리(동글동글한 느낌)
+   시스템 다크 모드와 무관하게 항상 같은 밝은 배색을 사용합니다.
+   (어르신 사용자에게는 화면마다 배색이 바뀌지 않는 일관성이 더 중요합니다)
+   ========================================================================== */
+:root {
+  /* 색상 */
+  --color-bg: #fff9db; /* 배경 - 부드러운 연노랑 */
+  --color-surface: #ffffff; /* 카드 등 표면 */
+  --color-primary: #ffd93d; /* 주요 버튼 - 밝은 노랑 (예: 이해했어요) */
+  --color-primary-active: #ffc700;
+  --color-accent: #a4de6c; /* 보조 버튼 - 연두 (예: 다시 해볼래요) */
+  --color-accent-active: #8bc34a;
+  --color-text: #2b2b2b; /* 본문 글자 - 대비를 위한 짙은 회색 */
+  --color-border: #e6dd9e;
+
+  /* 글자 크기 (최소 24px 이상) */
+  --font-size-body: 24px;
+  --font-size-title: 32px;
+
+  /* 모서리 (둥근 스타일) */
+  --radius-card: 24px;
+  --radius-button: 999px; /* 완전히 둥근 알약 모양 버튼 */
+
+  /* 터치 영역 (최소 48x48px 이상) */
+  --touch-target-min: 48px;
+}
+
+html {
+  height: 100%;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  color: var(--color-text);
+  background: var(--color-bg);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: var(--font-size-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 공통 버튼 스타일 - 둥글고 큼직해서 터치하기 쉬운 버튼 */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--touch-target-min);
+  min-height: var(--touch-target-min);
+  padding: 12px 28px;
+  border: none;
+  border-radius: var(--radius-button);
+  font-size: var(--font-size-body);
+  font-weight: 700;
+  font-family: inherit;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+}
+
+.btn-primary:active {
+  background: var(--color-primary-active);
+}
+
+.btn-accent {
+  background: var(--color-accent);
+}
+
+.btn-accent:active {
+  background: var(--color-accent-active);
+}
+
+/* 공통 카드 스타일 - 둥근 모서리의 표면 */
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: 24px;
+}
+
+/* ==========================================================================
+   홈 화면 - 카테고리 목록 (PLAN.md 6번 작업)
+   ========================================================================== */
+.home {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.home-title {
+  font-size: var(--font-size-title);
+}
+
+.home-subtitle {
+  font-size: var(--font-size-body);
+  margin-top: 8px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(120px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 420px;
+  margin-top: 32px;
+}
+
+/* 카테고리 아이콘 버튼 - 터치 영역 48x48px 이상, 둥근 모서리 */
+.category-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: var(--touch-target-min);
+  min-height: 128px;
+  padding: 20px 12px;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  font-family: inherit;
+  font-size: var(--font-size-body);
+  font-weight: 700;
+  color: var(--color-text);
+  cursor: pointer;
+  /* "카카오톡 페이스톡"처럼 띄어쓰기 있는 이름이 단어 중간에서 잘리지 않고
+     띄어쓰기 자리에서만 줄바꿈되도록 함 */
+  word-break: keep-all;
+}
+
+.category-button:active {
+  background: var(--color-primary);
+}
+
+.category-icon {
+  font-size: 40px;
+  line-height: 1;
+}
+
+/* ==========================================================================
+   단계별 안내 화면 - 스텝 1개 = 화면 1개 (PLAN.md 7번 작업)
+   ========================================================================== */
+.step-screen {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 24px;
+  gap: 20px;
+  text-align: center;
+}
+
+.step-progress {
+  font-size: var(--font-size-body);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.step-image {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.step-title {
+  font-size: var(--font-size-title);
+}
+
+.step-description {
+  font-size: var(--font-size-body);
+  max-width: 480px;
+  /* 문장이 바뀔 때마다(\n) 줄바꿈 - 어르신이 한 번에 읽기 쉽도록 */
+  white-space: pre-line;
+  text-align: left;
+}
+
+/* 카테고리 완료 화면 (PLAN.md 13번 작업) */
+.complete-icon {
+  font-size: 64px;
+  line-height: 1;
+}
+
+/* ==========================================================================
+   인터넷 연결 끊김 안내 화면 (PLAN.md 15번 작업)
+   어느 화면 위에도 덮어씌워지는 전체 화면 안내
+   ========================================================================== */
+.offline-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 24px;
+  text-align: center;
+}
+
+.offline-message {
+  font-size: var(--font-size-body);
+  max-width: 480px;
+}
+
+/* ==========================================================================
+   실습 화면 - 실제 조작을 흉내 낸 간단한 모형 화면 (PLAN.md 9번 작업)
+   ========================================================================== */
+.practice-mock {
+  width: 100%;
+  max-width: 320px;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  border: 3px dashed var(--color-accent-active);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.practice-mock-text {
+  font-size: var(--font-size-body);
+  white-space: pre-line;
+}
+
+/* ==========================================================================
+   이해 확인 화면 (PLAN.md 10번 작업)
+   ========================================================================== */
+.confirm-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ==========================================================================
+   OpenAI로 만든 쉬운 설명 - 로딩/실패/성공 표시 (PLAN.md 12번 작업)
+   ========================================================================== */
+.retry-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-size: var(--font-size-body);
+  text-align: center;
+}
+
+.retry-result {
+  max-width: 480px;
+  text-align: center;
+}

@@ -1,0 +1,105 @@
+{
+  "id": "facetalk",
+  "title": "카카오톡 페이스톡",
+  "icon": "📹",
+  "steps": [
+    {
+      "id": "find-kakao-icon",
+      "title": "카카오톡 아이콘 알아보기",
+      "description": "카카오톡은 노란 바탕에 어두운 말풍선 모양 아이콘이에요.\n스마트폰 화면에서 이 모양을 찾아보세요.",
+      "image": {
+        "src": "/screenshots/message/step-1.svg",
+        "alt": "노란 바탕에 어두운 말풍선 모양인 카카오톡 아이콘을 크게 보여주는 안내 그림"
+      },
+      "practiceInstruction": "화면에서 카카오톡 아이콘을 찾아보세요."
+    },
+    {
+      "id": "open-kakao-app",
+      "title": "카카오톡 앱 열기",
+      "description": "찾은 카카오톡 아이콘을 손가락으로 한 번 눌러요.\n카카오톡 앱이 열려요.",
+      "image": {
+        "src": "/screenshots/message/step-2.svg",
+        "alt": "홈 화면의 여러 아이콘 중 카카오톡 아이콘을 눌러 앱을 여는 모습을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "카카오톡 아이콘을 눌러서 앱을 열어 보세요."
+    },
+    {
+      "id": "open-chat-tab",
+      "title": "채팅 탭 열기",
+      "description": "카카오톡을 열면 처음엔 '친구' 화면이 보여요.\n화면 아래쪽에서 말풍선 모양 '채팅'을 찾아요.\n손가락으로 한 번 눌러요.",
+      "image": {
+        "src": "/screenshots/message/step-3.svg",
+        "alt": "화면 아래쪽 메뉴에서 말풍선 모양 채팅 아이콘을 누르는 모습을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "화면 아래 '채팅' 아이콘을 눌러 보세요."
+    },
+    {
+      "id": "open-chat-room",
+      "title": "대화방 찾아 들어가기",
+      "description": "채팅 목록에서 페이스톡을 걸고 싶은 사람의 이름을 찾아요.\n그 이름을 손가락으로 눌러요.\n대화방이 열려요.",
+      "image": {
+        "src": "/screenshots/message/step-4.svg",
+        "alt": "카카오톡 대화 목록에서 이름을 눌러 대화방을 여는 모습을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "대화 목록에서 이름 하나를 눌러 대화방을 열어 보세요."
+    },
+    {
+      "id": "open-plus-menu",
+      "title": "메시지 입력창의 + 버튼 누르기",
+      "description": "대화방 아래쪽 '+' 버튼을 찾아요.\n손가락으로 한 번 눌러요.\n여러 가지 메뉴가 나와요.",
+      "image": {
+        "src": "/screenshots/facetalk/step-plus-button.svg",
+        "alt": "대화방 아래쪽 입력창 옆 + 버튼을 누르는 모습을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "대화방 아래 '+' 버튼을 눌러 보세요."
+    },
+    {
+      "id": "tap-call-menu",
+      "title": "통화하기 누르기",
+      "description": "여러 메뉴가 나와요.\n그중에서 '통화하기'를 찾아요.\n손가락으로 한 번 눌러요.",
+      "image": {
+        "src": "/screenshots/facetalk/step-call-menu.svg",
+        "alt": "여러 메뉴 아이콘 중 통화하기를 누르는 모습을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "메뉴에서 '통화하기'를 눌러 보세요."
+    },
+    {
+      "id": "tap-facetalk",
+      "title": "페이스톡 누르기",
+      "description": "'음성통화'와 '페이스톡' 중 하나를 고르는 화면이 나와요.\n'페이스톡'을 눌러요.\n친구에게 페이스톡이 요청돼요.",
+      "image": {
+        "src": "/screenshots/facetalk/step-facetalk-option.svg",
+        "alt": "음성통화와 페이스톡 중 페이스톡을 선택하는 모습을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "'페이스톡'을 눌러 보세요."
+    },
+    {
+      "id": "during-facetalk",
+      "title": "화면 보며 통화하기",
+      "description": "친구가 받으면 화면에 친구 얼굴이 나타나요.\n아래쪽에 마이크·카메라 버튼이 있어요.\n그 버튼으로 소리와 화면을 켜고 끌 수 있어요.",
+      "image": {
+        "src": "/screenshots/facetalk/step-during.svg",
+        "alt": "영상 통화 화면과 마이크·카메라·종료 버튼을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "화면 아래 마이크나 카메라 버튼을 눌러 켜고 꺼 보세요."
+    },
+    {
+      "id": "flip-camera",
+      "title": "카메라 전환하기",
+      "description": "화면 오른쪽 위에 카메라 전환 아이콘이 있어요.\n그 아이콘을 누르면 나를 비추는 카메라와 뒤쪽 풍경을 비추는 카메라를 바꿀 수 있어요.\n보여주고 싶은 것이 있을 때 눌러 보세요.",
+      "image": {
+        "src": "/screenshots/facetalk/step-camera-flip.svg",
+        "alt": "영상 통화 화면 오른쪽 위 카메라 전환 아이콘을 누르는 모습을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "화면 오른쪽 위 카메라 전환 아이콘을 눌러 보세요."
+    }
+  ],
+  "mistakeRecoveryStep": {
+    "title": "실수로 건 페이스톡 끊기",
+    "description": "실수로 페이스톡을 걸었을 때는 당황하지 않아도 돼요.\n화면 아래 '종료'를 눌러요.\n통화가 바로 끊겨요.",
+    "image": {
+      "src": "/screenshots/facetalk/mistake.svg",
+      "alt": "영상 통화 화면에서 종료 버튼을 눌러 페이스톡을 끊는 모습을 보여주는 안내 그림"
+    }
+  }
+}

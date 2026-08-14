@@ -1,0 +1,11 @@
+<svg width="320" height="480" viewBox="0 0 320 480" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="318" height="478" rx="28" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2"/>
+  <rect x="16" y="16" width="288" height="52" rx="12" fill="#ffffff" stroke="#dddddd" stroke-width="1"/>
+  <text x="160" y="40" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#2b2b2b"><tspan x="160" dy="0">페이스톡 누르기</tspan></text>
+  <g><rect x="40" y="136" width="240" height="140" rx="18" fill="#ffffff" stroke="#dddddd" stroke-width="2"/><text x="160" y="166" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#2b2b2b">통화 방법을 선택하세요</text><rect x="60" y="180" width="200" height="40" rx="12" fill="#ffffff" stroke="#eeeeee" stroke-width="1"/><circle cx="82" cy="200" r="12" fill="#4CAF50"/><text x="110" y="206" font-family="sans-serif" font-size="15" fill="#555555">음성통화</text><rect x="60" y="226" width="200" height="40" rx="12" fill="#E0F2F1" stroke="#26A69A" stroke-width="3"/><circle cx="82" cy="246" r="12" fill="#26A69A"/><g transform="translate(76,242)">
+    <rect x="0" y="0" width="7.5" height="8" rx="1.5" fill="#ffffff"/>
+    <polygon points="7.5,2.5 11.5,0.5 11.5,7.5 7.5,5.5" fill="#ffffff"/>
+  </g><text x="110" y="252" font-family="sans-serif" font-size="15" font-weight="700" fill="#2b2b2b">페이스톡</text></g>
+  <rect x="16" y="384" width="288" height="80" rx="12" fill="#ffffff" stroke="#dddddd" stroke-width="1"/>
+  <text x="160" y="414" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#555555"><tspan x="160" dy="0">'페이스톡'을 눌러요. 친구에게</tspan><tspan x="160" dy="24">요청이 가요</tspan></text>
+</svg>

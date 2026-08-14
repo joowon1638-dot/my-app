@@ -1,0 +1,75 @@
+{
+  "id": "message",
+  "title": "카카오톡 및 문자 보내기",
+  "icon": "💬",
+  "steps": [
+    {
+      "id": "find-kakao-icon",
+      "title": "카카오톡 아이콘 알아보기",
+      "description": "카카오톡은 노란 바탕에 어두운 말풍선 모양 아이콘이에요.\n스마트폰 화면에서 이 모양을 찾아보세요.",
+      "image": {
+        "src": "/screenshots/message/step-1.svg",
+        "alt": "노란 바탕에 어두운 말풍선 모양인 카카오톡 아이콘을 크게 보여주는 안내 그림"
+      },
+      "practiceInstruction": "화면에서 카카오톡 아이콘을 찾아보세요."
+    },
+    {
+      "id": "open-kakao-app",
+      "title": "카카오톡 앱 열기",
+      "description": "찾은 카카오톡 아이콘을 손가락으로 한 번 눌러요.\n카카오톡 앱이 열려요.",
+      "image": {
+        "src": "/screenshots/message/step-2.svg",
+        "alt": "홈 화면의 여러 아이콘 중 카카오톡 아이콘을 눌러 앱을 여는 모습을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "카카오톡 아이콘을 눌러서 앱을 열어 보세요."
+    },
+    {
+      "id": "open-chat-tab",
+      "title": "채팅 탭 열기",
+      "description": "카카오톡을 열면 처음엔 '친구' 화면이 보여요.\n화면 아래쪽에서 말풍선 모양 '채팅'을 찾아요.\n손가락으로 한 번 눌러요.",
+      "image": {
+        "src": "/screenshots/message/step-3.svg",
+        "alt": "화면 아래쪽 메뉴에서 말풍선 모양 채팅 아이콘을 누르는 모습을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "화면 아래 '채팅' 아이콘을 눌러 보세요."
+    },
+    {
+      "id": "open-chat-room",
+      "title": "대화방 찾아 들어가기",
+      "description": "채팅 목록에서 문자를 보내고 싶은 사람의 이름을 찾아요.\n그 이름을 손가락으로 눌러요.\n대화방이 열려요.",
+      "image": {
+        "src": "/screenshots/message/step-4.svg",
+        "alt": "카카오톡 대화 목록에서 이름을 눌러 대화방을 여는 모습을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "대화 목록에서 이름 하나를 눌러 대화방을 열어 보세요."
+    },
+    {
+      "id": "type-message",
+      "title": "메시지 입력하기",
+      "description": "화면 아래쪽 '메시지 입력' 칸을 눌러요.\n자판이 나타나면 하고 싶은 말을 적어요.",
+      "image": {
+        "src": "/screenshots/message/step-5.svg",
+        "alt": "대화방 아래 메시지 입력 칸에 메시지를 입력하는 모습을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "아래 입력 칸에 하고 싶은 말을 적어 보세요."
+    },
+    {
+      "id": "send-message",
+      "title": "보내기 버튼 누르기",
+      "description": "글자를 적으면 입력 칸 오른쪽에 노란색 동그라미 버튼이 나타나요.\n그 버튼을 눌러요.\n메시지가 전송돼요.",
+      "image": {
+        "src": "/screenshots/message/step-6.svg",
+        "alt": "입력한 메시지 옆 노란색 동그라미 보내기 버튼을 누르는 모습을 보여주는 안내 그림"
+      },
+      "practiceInstruction": "노란색 동그라미 보내기 버튼을 눌러 메시지를 보내 보세요."
+    }
+  ],
+  "mistakeRecoveryStep": {
+    "title": "잘못 보낸 메시지 삭제하기",
+    "description": "잘못 보낸 메시지를 손가락으로 길게 눌러요.\n메뉴가 나오면 \"삭제\"를 눌러요.\n메시지가 지워져요.",
+    "image": {
+      "src": "/screenshots/message/mistake.svg",
+      "alt": "보낸 메시지를 길게 눌러 나온 메뉴에서 삭제를 선택하는 모습을 보여주는 안내 그림"
+    }
+  }
+}

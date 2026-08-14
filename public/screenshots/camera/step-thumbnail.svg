@@ -1,0 +1,8 @@
+<svg width="320" height="480" viewBox="0 0 320 480" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="318" height="478" rx="28" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2"/>
+  <rect x="16" y="16" width="288" height="52" rx="12" fill="#ffffff" stroke="#dddddd" stroke-width="1"/>
+  <text x="160" y="40" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#2b2b2b"><tspan x="160" dy="0">방금 찍은 사진 확인하기</tspan></text>
+  <g><rect x="20" y="76" width="280" height="230" rx="12" fill="#2b2b2b"/><rect x="38" y="240" width="60" height="60" rx="10" fill="none" stroke="#ffffff" stroke-width="4"/><rect x="44" y="246" width="48" height="48" rx="8" fill="#8D6E63"/><circle cx="68" cy="268" r="10" fill="#FFD54F"/><circle cx="160" cy="321" r="28" fill="none" stroke="#ffffff" stroke-width="4"/><circle cx="160" cy="321" r="20" fill="#ffffff"/></g>
+  <rect x="16" y="384" width="288" height="80" rx="12" fill="#ffffff" stroke="#dddddd" stroke-width="1"/>
+  <text x="160" y="414" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#555555"><tspan x="160" dy="0">왼쪽 아래 작은 사진(미리보기)을</tspan><tspan x="160" dy="24">눌러요</tspan></text>
+</svg>

@@ -1,0 +1,13 @@
+<svg width="320" height="480" viewBox="0 0 320 480" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="318" height="478" rx="28" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2"/>
+  <rect x="16" y="16" width="288" height="52" rx="12" fill="#ffffff" stroke="#dddddd" stroke-width="1"/>
+  <text x="160" y="40" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#2b2b2b"><tspan x="160" dy="0">카메라 앱 열기</tspan></text>
+  <g><rect x="36" y="82" width="72" height="72" rx="16" fill="#ffffff" stroke="#e6e6e6" stroke-width="1"/><circle cx="72" cy="118" r="20.160000000000004" fill="#CFD8DC" opacity="0.55"/><rect x="120" y="78" width="80" height="80" rx="20" fill="none" stroke="#9575CD" stroke-width="4"/><rect x="124" y="82" width="72" height="72" rx="16" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/><g transform="translate(145,106.75)">
+    <rect x="0" y="4" width="30" height="20" rx="3.75" fill="#9575CD"/>
+    <rect x="8.75" y="0" width="12.5" height="6.25" rx="2.5" fill="#9575CD"/>
+    <circle cx="15" cy="15" r="6.5" fill="#ffffff"/>
+    <circle cx="15" cy="15" r="3.75" fill="#9575CD"/>
+  </g><text x="160" y="176" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#2b2b2b">카메라</text><rect x="212" y="82" width="72" height="72" rx="16" fill="#ffffff" stroke="#e6e6e6" stroke-width="1"/><circle cx="248" cy="118" r="20.160000000000004" fill="#B0BEC5" opacity="0.55"/><rect x="36" y="170" width="72" height="72" rx="16" fill="#ffffff" stroke="#e6e6e6" stroke-width="1"/><circle cx="72" cy="206" r="20.160000000000004" fill="#CFD8DC" opacity="0.55"/><rect x="124" y="170" width="72" height="72" rx="16" fill="#ffffff" stroke="#e6e6e6" stroke-width="1"/><circle cx="160" cy="206" r="20.160000000000004" fill="#B0BEC5" opacity="0.55"/><rect x="212" y="170" width="72" height="72" rx="16" fill="#ffffff" stroke="#e6e6e6" stroke-width="1"/><circle cx="248" cy="206" r="20.160000000000004" fill="#CFD8DC" opacity="0.55"/></g>
+  <rect x="16" y="384" width="288" height="80" rx="12" fill="#ffffff" stroke="#dddddd" stroke-width="1"/>
+  <text x="160" y="414" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#555555"><tspan x="160" dy="0">홈 화면에서 카메라 아이콘을 찾아</tspan><tspan x="160" dy="24">눌러요</tspan></text>
+</svg>
